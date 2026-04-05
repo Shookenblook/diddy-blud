@@ -1,0 +1,2 @@
+script_key="YJzmXKmpaGUDAIKSRoSiRiQKRKvzAlXb";
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/3f919ffdd4f3c1ec264f3d9c6cf3c9f4.lua"))()
